@@ -30,7 +30,7 @@
 <nav class="p-meniu" id="p-meniu" aria-label="Meniul panoului"><ul>
   @foreach ($menu as [$label, $route, $perm])
     @if ($u->allows($perm) && Route::has($route))
-      <li><a href="{{ route($route) }}" @if(request()->routeIs(Str::beforeLast($route, '.').'.*') || request()->routeIs($route)) aria-current="page" @endif>{{ $label }}</a></li>
+      <li><a href="{{ route($route) }}" @if(request()->routeIs($route) || (substr_count($route, '.') > 1 && request()->routeIs(Str::beforeLast($route, '.').'.*')) || ($route === 'panou.products.index' && request()->routeIs('panou.collections.*')) || ($route === 'panou.seo.index' && request()->routeIs('panou.redirects.*'))) aria-current="page" @endif>{{ $label }}</a></li>
     @endif
   @endforeach
   <li><a href="{{ url('/') }}" target="_blank" rel="noopener">Vezi site-ul</a></li>

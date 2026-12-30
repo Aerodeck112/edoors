@@ -38,7 +38,8 @@
 
     @if ($product->tr('description'))
       <h2>{{ __('site.product_description') }}</h2>
-      <div class="proza">{!! $product->tr('description') !!}</div>
+      {{-- Textul importat începe uneori cu propriul titlu «Descriere»; nu îl afișăm de două ori. --}}
+      <div class="proza">{!! preg_replace('/^\s*(<(p|h[2-4]|strong|div)[^>]*>\s*)*(Descriere|Leírás|Description)\s*(<br\s*\/?>|<\/(p|h[2-4]|strong|div)>\s*)+/iu', '', $product->tr('description')) !!}</div>
     @endif
 
     @if ($product->specs)

@@ -52,7 +52,7 @@
         <legend>{{ __('form.q4') }}</legend><p class="pas__indiciu">{{ __('form.q4_hint') }}</p>
         <div class="rand">
           <label class="camp"><span>{{ __('form.name') }} <small>({{ __('form.required') }})</small></span><input type="text" name="name" placeholder="{{ __('form.name_ph') }}" required autocomplete="name" maxlength="160"></label>
-          <label class="camp"><span>{{ __('form.phone') }} <small>({{ __('form.required') }})</small></span><input type="tel" name="phone" placeholder="{{ __('form.phone_ph') }}" required autocomplete="tel" inputmode="tel" maxlength="22" pattern="[0-9+()\s\-.]{7,22}"></label>
+          <label class="camp"><span>{{ __('form.phone') }} <small>({{ __('form.required') }})</small></span><input type="tel" name="phone" placeholder="{{ __('form.phone_ph') }}" required autocomplete="tel" inputmode="tel" maxlength="22" pattern="[0-9+\(\)\s.\-]{7,22}"></label>
         </div>
         <div class="rand">
           <label class="camp"><span>{{ __('form.email') }} <small>({{ __('form.optional') }})</small></span><input type="email" name="email" placeholder="{{ __('form.email_ph') }}" autocomplete="email" inputmode="email" maxlength="190"></label>

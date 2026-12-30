@@ -254,6 +254,7 @@ $$('[data-cerere]').forEach((root, idx) => {
     back.hidden = n === 1; next.hidden = n === steps.length; send.hidden = n !== steps.length;
     $('[data-cerere-nr]', root).textContent = n;
     $('[data-cerere-pas-text]', root).textContent = T.step.replace(':n', n).replace(':total', steps.length);
+    const bar = $('.cerere__progres span', root); if (bar) bar.style.width = `${(n / steps.length) * 100}%`;
     msg.textContent = '';
     if (focus) { const l = $('legend', steps[n - 1]); l.tabIndex = -1; l.focus(); }
     persist();
