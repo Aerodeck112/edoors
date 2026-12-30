@@ -1,0 +1,149 @@
+[
+    {
+        "sitemap": "https://edoors.ro/wp-sitemap.xml",
+        "status": 200,
+        "location": null,
+        "xml": true,
+        "locs": 2
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap_index.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap.xml",
+        "status": 301,
+        "location": "https://edoors.ro/wp-sitemap.xml",
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-1.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-2.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-3.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-4.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-5.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-6.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-7.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-8.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-9.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-10.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-11.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-12.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-13.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-14.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-15.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/sitemap-16.xml",
+        "status": 404,
+        "location": null,
+        "xml": false,
+        "locs": 0
+    },
+    {
+        "sitemap": "https://edoors.ro/wp-sitemap-posts-page-1.xml",
+        "status": 200,
+        "location": null,
+        "xml": true,
+        "locs": 262
+    },
+    {
+        "sitemap": "https://edoors.ro/wp-sitemap-posts-ova_framework_hf_el-1.xml",
+        "status": 200,
+        "location": null,
+        "xml": true,
+        "locs": 2
+    }
+]

@@ -1,0 +1,17 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+content-type: application/json; charset=UTF-8
+x-robots-tag: noindex
+link: <https://edoors.ro/wp-json/>; rel="https://api.w.org/"
+x-content-type-options: nosniff
+access-control-expose-headers: X-WP-Total, X-WP-TotalPages, Link
+access-control-allow-headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type
+allow: GET
+vary: Origin,User-Agent
+etag: "5286-1798652842;;;"
+x-litespeed-cache: miss
+content-length: 560
+date: Wed, 30 Dec 2026 17:47:22 GMT
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000
+
