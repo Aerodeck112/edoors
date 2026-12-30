@@ -1,0 +1,50 @@
+
+---Downloaded files---
+The import files for: Demo Import were successfully downloaded!
+Initial max execution time = 300
+Files info:
+Site URL = https://vitimtest.eu
+Data file = /home/vitimtes/public_html/wp-content/themes/moore/install-resource/demo-import/demo-content.xml
+Widget file = /home/vitimtes/public_html/wp-content/themes/moore/install-resource/demo-import/widgets.wie
+Customizer file = /home/vitimtes/public_html/wp-content/themes/moore/install-resource/demo-import/customize.dat
+Redux files:
+not defined!
+
+---ocdi/before_content_import---
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Main Sidebar : 
+
+Caută - No Title - Imported
+Categorii - Categories - Imported
+Recent Posts With Thumbnails - No Title - Imported
+Nor de etichete - No Title - Imported
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+
